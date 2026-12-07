@@ -20,3 +20,6 @@ I analyzed how fraudulent hardware — specifically ATM and point-of-sale skimmi
 Fraudulent hardware incidents sit at the intersection of physical and digital evidence. A structured approach — technical forensic analysis combined with legal and procedural discipline — is what determines the true scope of a compromise and whether the evidence holds up afterward.
 
 📄 Full write-up: [document.md](document.md)
+
+
+**Full document as PDF:** [document.pdf](document.pdf)
