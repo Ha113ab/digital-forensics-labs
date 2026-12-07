@@ -28,3 +28,6 @@ I wrote the operational plan for launching an enterprise dark web monitoring and
 The General Counsel briefing makes the case in legal terms: the program demonstrates duty of care, enables timely breach notification (GDPR, CCPA, SEC), preserves evidence under chain of custody for prosecution, and does it with safeguards — monitoring limited to company assets, Legal review before any external action, and defined law-enforcement coordination procedures.
 
 📄 Full plan and briefing: [document.md](document.md)
+
+
+**Full document as PDF:** [document.pdf](document.pdf)
