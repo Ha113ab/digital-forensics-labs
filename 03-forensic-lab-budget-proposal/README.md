@@ -27,3 +27,6 @@ Writing from the CIO/CISO seat, I built a complete budget proposal for standing 
 A forensics lab is not just an equipment purchase. Hardware, court-defensible software, certified people, and evidence infrastructure have to be budgeted together, or the capability fails exactly when it is needed most — in front of a judge, a regulator, or an insurer.
 
 📄 Full proposal with itemized tables: [document.md](document.md)
+
+
+**Full document as PDF:** [document.pdf](document.pdf)
