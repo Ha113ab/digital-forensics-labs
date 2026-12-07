@@ -23,3 +23,6 @@ Tower data supports geolocation corroboration (cross-checking extracted CSLI aga
 Mobile devices are digital witnesses, but their testimony is incomplete without context. Tower data grounds abstract call records in physical geography and turns raw metadata into spatially meaningful evidence.
 
 📄 Full report: [document.md](document.md)
+
+
+**Full document as PDF:** [document.pdf](document.pdf)
