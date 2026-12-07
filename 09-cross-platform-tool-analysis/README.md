@@ -23,3 +23,6 @@ A tiered model: train analysts on free logical-acquisition tools for basic mobil
 No single tool covers a modern investigation. Competence means knowing the matrix — which tool, on which platform, for which artifact — and being honest about where the coverage ends.
 
 📄 Full matrix and gap analysis: [document.md](document.md)
+
+
+**Full document as PDF:** [document.pdf](document.pdf)
