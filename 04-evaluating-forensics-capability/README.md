@@ -18,3 +18,6 @@ I evaluated, from a CIO/CISO perspective, whether an organization that already r
 Adding a forensics capability is a strategic investment, and the model that fits best is a **hybrid**: basic internal forensic readiness for speed and control, with advanced investigations and high-stakes testimony handled by the MSSP or an external firm. That balance delivers flexibility, cost control, and legal protection while internal maturity grows.
 
 📄 Full analysis: [document.md](document.md)
+
+
+**Full document as PDF:** [document.pdf](document.pdf)
