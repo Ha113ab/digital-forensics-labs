@@ -19,3 +19,6 @@ I analyzed the April 2023 takedown of Genesis Market — one of the world's larg
 Technology did not crack this case — legal alignment did. Treaties moved the evidence, Europol synchronized the timing, and parallel national prosecutions kept the pressure on. When cybercrime ignores borders, the only effective answer is legal systems that are synchronized behind consistent rules.
 
 📄 Full case study: [document.md](document.md)
+
+
+**Full document as PDF:** [document.pdf](document.pdf)
