@@ -25,3 +25,6 @@ I wrote a strategic white paper on why traditional, endpoint-focused forensics f
 You cannot investigate what you did not record. Cloud forensic readiness is decided before the incident — in logging, immutability, and automation — not during it.
 
 📄 Full white paper: [document.md](document.md)
+
+
+**Full document as PDF:** [document.pdf](document.pdf)
