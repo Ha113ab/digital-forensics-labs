@@ -24,3 +24,6 @@ Cost is only half the analysis. Internal teams respond faster because they alrea
 3. **Phase 3 (Year 3):** Primarily in-house, MSSP only for overflow and highly specialized requests.
 
 📄 Full analysis with the complete budget table: [document.md](document.md)
+
+
+**Full document as PDF:** [document.pdf](document.pdf)
