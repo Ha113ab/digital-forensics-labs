@@ -28,3 +28,6 @@ Across all three roles the same four gaps appeared: industry-recognized certific
 Gap analysis only works if it is honest. Naming exactly which certifications, tools, and casework experience a role requires — and admitting where I fall short — turned a vague ambition into a sequenced, measurable plan.
 
 📄 Full report: [document.md](document.md)
+
+
+**Full document as PDF:** [document.pdf](document.pdf)
