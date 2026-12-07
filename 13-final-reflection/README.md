@@ -14,3 +14,6 @@ This reflection closes out the portfolio using a What / So What / Now What struc
 **Now what** — I am carrying this forward deliberately: more hands-on lab work, additional certifications, and deeper skill with tools like Wireshark and forensic software, aimed at a career in digital forensics or security operations. The mindset I keep is the one this portfolio is built on — never just ask how a system works; ask how it can be defended.
 
 📄 Full reflection: [document.md](document.md)
+
+
+**Full document as PDF:** [document.pdf](document.pdf)
