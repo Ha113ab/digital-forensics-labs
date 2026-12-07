@@ -23,3 +23,6 @@ I produced the initial digital forensic assessment for a missing-person investig
 Good forensic assessment is mostly discipline: preserve first, prioritize by evidentiary value, correlate across independent sources, and state clearly what the data proves, what it suggests, and what it cannot say.
 
 📄 Full assessment: [document.md](document.md)
+
+
+**Full document as PDF:** [document.pdf](document.pdf)
