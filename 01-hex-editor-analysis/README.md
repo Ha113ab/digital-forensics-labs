@@ -26,3 +26,6 @@ I examined a plain text file at the byte level using the Hex Editor plugin in No
 A single altered byte changes the evidence. That is why forensic work relies on write-blockers and forensic imaging — and why hex analysis is the foundation for verifying file authenticity, detecting tampering, and finding data that surface-level tools never show.
 
 📄 Full write-up: [document.md](document.md)
+
+
+**Full document as PDF:** [document.pdf](document.pdf)
